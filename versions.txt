@@ -1,1 +1,1 @@
-tn.zicafe.club 1 1.0 168ffcb4aa07f9d0df5a427f10076fe2d9040202735feba2fb7ee8d181df8a97 2104895 zicafe-club-1.0.apk
+tn.zicafe.club 2 1.1 41b1649609d3cc8ed4f8b2cee89357c7a781284c0968a8e6026efed01d4557fc 2093755 zicafe-club-1.1.apk
